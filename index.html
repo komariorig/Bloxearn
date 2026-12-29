@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BloxEarn — задания и награды</title>
+<style>
+:root{--bg:#0b0b13;--panel:#151522;--panel2:#1d1d2d;--text:#f5f4ff;--muted:#a5a3b8;--purple:#9167ff;--pink:#d16bff;--green:#57dda1}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% -10%,#302052 0,transparent 35%),var(--bg);color:var(--text);font:15px system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:18px 18px 10px;display:flex;align-items:center;justify-content:space-between;max-width:760px;margin:auto}
+.logo{font-size:22px;font-weight:850;letter-spacing:-.7px}.logo span{color:#ae8cff}.pill{background:#242139;border:1px solid #393052;border-radius:30px;padding:8px 12px;color:#cbbaff;font-size:12px}
+main{max-width:760px;margin:auto;padding:12px 16px 100px}.hero{background:linear-gradient(130deg,#6540c9,#39266f 60%,#242047);border:1px solid #8a68dc;border-radius:24px;padding:22px;box-shadow:0 16px 45px #0005}
+.eyebrow{font-size:12px;color:#e0d5ff}.balance{font-size:38px;font-weight:850;letter-spacing:-1px;margin:6px 0}.balance small{font-size:17px;color:#e2d6ff}.sub{color:#d8cdf8;font-size:13px}
+.actions{display:flex;gap:10px;margin-top:18px}.btn{border:0;border-radius:13px;padding:12px 16px;font-weight:750;font-size:14px;cursor:pointer}.primary{background:#fff;color:#34215f}.secondary{background:#ffffff20;color:white;border:1px solid #ffffff35}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin:26px 2px 12px}.section-head h2{font-size:18px;margin:0}.muted{color:var(--muted);font-size:12px}
+.task{display:flex;align-items:center;gap:13px;background:var(--panel);border:1px solid #29283a;border-radius:18px;padding:14px;margin-bottom:10px}.task-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:#30234e;font-size:23px;flex-shrink:0}.task-info{flex:1;min-width:0}.task-info b{display:block;font-size:14px}.task-info span{font-size:12px;color:var(--muted)}.reward{color:var(--green);font-weight:800;font-size:13px;white-space:nowrap}
+.notice{margin-top:16px;padding:13px 14px;border:1px solid #48405f;background:#171523;border-radius:14px;color:#c5bfd8;font-size:12px;line-height:1.5}
+nav{position:fixed;bottom:0;left:0;right:0;background:#11111beF;border-top:1px solid #29283a;display:flex;justify-content:center;gap:0;padding:9px 5px calc(9px + env(safe-area-inset-bottom));backdrop-filter:blur(16px)}
+nav button{background:none;border:0;color:#9e9bad;flex:1;max-width:180px;padding:7px 3px;font-size:11px;cursor:pointer}nav button.active{color:#c3aaff}nav .ico{display:block;font-size:19px;margin-bottom:3px}
+.page{display:none}.page.active{display:block}.card{background:var(--panel);border:1px solid #29283a;border-radius:18px;padding:17px;margin-bottom:12px}.card h3{margin:0 0 7px;font-size:16px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+input{width:100%;margin:9px 0 12px;background:#0e0e18;border:1px solid #39364e;border-radius:12px;padding:13px;color:white;font:inherit}.wide{width:100%;background:var(--purple);color:white}.tag{display:inline-block;background:#28213e;color:#cbbaff;padding:5px 9px;border-radius:20px;font-size:11px;margin-top:9px}
+.empty{text-align:center;padding:35px 15px;color:var(--muted)}.avatar{width:66px;height:66px;border-radius:22px;background:linear-gradient(135deg,#a16bff,#e36cff);display:grid;place-items:center;font-size:28px;margin-bottom:14px}
+</style>
+</head>
+<body>
+<header><div class="logo">Blox<span>Earn</span></div><div class="pill">✦ DEMO-ВЕРСИЯ</div></header>
+<main>
+<section id="home" class="page active">
+ <div class="hero">
+  <div class="eyebrow">ТВОЙ БАЛАНС</div>
+  <div class="balance">0 <small>R$</small></div>
+  <div class="sub">Демо-баланс · реальные выплаты пока не подключены</div>
+  <div class="actions"><button class="btn primary" onclick="show('tasks')">Заработать</button><button class="btn secondary" onclick="show('withdraw')">Вывод</button></div>
+ </div>
+ <div class="section-head"><h2>Популярные задания</h2><span class="muted">Смотреть все →</span></div>
+ <div class="task"><div class="task-icon">🎨</div><div class="task-info"><b>Нарисуй аватар</b><span>Творческое задание</span></div><div class="reward">Награда*</div></div>
+ <div class="task"><div class="task-icon">📣</div><div class="task-info"><b>Задания спонсоров</b><span>Проверяемые рекламные задания</span></div><div class="reward">Награда*</div></div>
+ <div class="notice">*Награды пока демонстрационные. Не отправляй деньги и не вводи пароль Roblox на сторонних страницах.</div>
+</section>
+<section id="tasks" class="page">
+ <div class="section-head"><h2>Задания</h2><span class="muted">Каталог</span></div>
+ <div class="card"><h3>🎨 Создание аватара</h3><p>Нарисуй оригинальный аватар по заданию. В будущем здесь появится загрузка работы и проверка модератором.</p><span class="tag">Творчество</span></div>
+ <div class="card"><h3>📢 Задания спонсоров</h3><p>Здесь будут размещаться рекламные задания с понятными условиями и проверкой выполнения. Подписки не засчитываются автоматически в демо-версии.</p><span class="tag">Спонсорские задания</span></div>
+ <div class="card"><h3>🛡️ Безопасность</h3><p>Никогда не сообщай пароль, cookie или коды подтверждения Roblox. Для будущего вывода будет достаточно публичной ссылки на Game Pass.</p></div>
+</section>
+<section id="withdraw" class="page">
+ <div class="section-head"><h2>Вывод Robux</h2></div>
+ <div class="card"><h3>Через Game Pass</h3><p>В рабочей версии сервер проверит публичный Game Pass, рассчитает цену с учётом комиссии и покажет ожидаемую сумму после удержаний.</p><input placeholder="Ссылка на твой Game Pass" disabled><button class="btn wide" disabled>Вывод пока недоступен</button><span class="tag">Будет подключено позже</span></div>
+ <div class="notice">Не создавай Game Pass специально по ссылкам от незнакомцев и не оплачивай «комиссию за разблокировку».</div>
+</section>
+<section id="profile" class="page">
+ <div class="section-head"><h2>Профиль</h2></div>
+ <div class="card"><div class="avatar">👤</div><h3>Гость</h3><p>Вход и привязка аккаунта появятся после настройки безопасной авторизации.</p></div>
+ <div class="card"><h3>История операций</h3><p>Пока операций нет.</p></div>
+</section>
+</main>
+<nav>
+ <button class="active" data-page="home" onclick="show('home',this)"><span class="ico">⌂</span>Главная</button>
+ <button data-page="tasks" onclick="show('tasks',this)"><span class="ico">✦</span>Задания</button>
+ <button data-page="withdraw" onclick="show('withdraw',this)"><span class="ico">↗</span>Вывод</button>
+ <button data-page="profile" onclick="show('profile',this)"><span class="ico">◉</span>Профиль</button>
+</nav>
+<script>
+function show(id,el){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));let b=el||document.querySelector('nav button[data-page="'+id+'"]');if(b)b.classList.add('active');window.scrollTo(0,0)}
+</script>
+</body></html>
